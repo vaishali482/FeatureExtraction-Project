@@ -1,4 +1,6 @@
+# Feature Extraction Using Pandas (Python)
 
+A comprehensive data preprocessing and feature engineering project built with **Python** and **Pandas**. This repository demonstrates how to transform raw datasets into clean, structured, and machine learning-ready data by applying various feature extraction and preprocessing techniques.
 ## 📌 Features
 
 * 📂 Data loading and preprocessing
